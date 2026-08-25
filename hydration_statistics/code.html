@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>HydroMate - Statistics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#aee9f5",
+                    "surface": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#ecf9ff",
+                    "background": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#404850",
+                    "surface-container-highest": "#e0e3e5",
+                    "outline": "#707881",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-bright": "#f7f9fb",
+                    "primary": "#005d90",
+                    "on-secondary-fixed": "#001f24",
+                    "secondary-fixed-dim": "#95d0dc",
+                    "on-primary-fixed-variant": "#004b74",
+                    "on-secondary-container": "#2f6b75",
+                    "primary-fixed": "#cde5ff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#001f27",
+                    "secondary": "#2a6671",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#007c95",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-tint": "#006399",
+                    "inverse-surface": "#2d3133",
+                    "secondary-fixed": "#b1ecf8",
+                    "surface-dim": "#d8dadc",
+                    "on-surface": "#191c1e",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "inverse-primary": "#94ccff",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#bfc7d1",
+                    "on-background": "#191c1e",
+                    "tertiary-fixed": "#b3ebff",
+                    "tertiary": "#006176",
+                    "on-primary-fixed": "#001d32",
+                    "on-secondary-fixed-variant": "#054e58",
+                    "primary-container": "#0077b6",
+                    "tertiary-fixed-dim": "#4cd6fb",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed-dim": "#94ccff",
+                    "on-primary-container": "#f3f7ff",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eceef0",
+                    "on-tertiary-fixed-variant": "#004e5f",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "md": "16px",
+                    "base": "8px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Inter"
+                    ],
+                    "title-lg": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "label-lg": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "letterSpacing": "0.5px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "57px",
+                            {
+                                    "lineHeight": "64px",
+                                    "letterSpacing": "-0.25px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "title-lg": [
+                            "22px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.25px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.1px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "34px",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-bar-animate {
+            animation: growUp 1s ease-out forwards;
+            transform-origin: bottom;
+            transform: scaleY(0);
+        }
+        @keyframes growUp {
+            to { transform: scaleY(1); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-[88px] pt-[64px] font-body-lg">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 dark:border-outline/20 shadow-sm flex items-center justify-between px-margin-mobile h-16 max-w-screen-xl mx-auto left-0 right-0">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="water_drop">water_drop</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">HydroMate</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden shadow-sm hover:bg-surface-container-highest transition-colors active:scale-95 duration-200">
+<img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNN9-u74EMLXrOdocxe9u_IS7zLQa3_GTIG0kOTs779CzIJDevX5Xv9ZP85Kzm3FQVlfka_bWnHsOFFZnhMPTDnMrD7OTp8O-NZVoVh0AoM4XxDJfi-38YpEl8a51ehBbUM60fKzkLNWP-OyZvWAXlAhbFN-WoqbO-Jx3-fynEKHYqhIc4GaIAluxf3jOlP7eyBNCHJ6YnMEcoBYAHiKuDsrqec0rydmXiQEtScVfo8GxwDS-uIHku0A"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-screen-xl mx-auto px-margin-mobile md:px-margin-desktop py-lg grid gap-lg md:grid-cols-12">
+<!-- Weekly Chart Section -->
+<section class="md:col-span-12 bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 p-lg">
+<div class="flex justify-between items-center mb-md">
+<h2 class="font-title-lg text-title-lg text-on-surface">Weekly Overview</h2>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-lg text-label-lg">
+<span>This Week</span>
+<span class="material-symbols-outlined" style="font-size: 18px;">expand_more</span>
+</div>
+</div>
+<!-- Pseudo MPAndroidChart Style Bar Chart -->
+<div class="relative h-[250px] w-full flex items-end justify-between pt-lg pb-md px-sm border-b border-outline-variant/30">
+<!-- Y-Axis Grid Lines (Decorative) -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none pb-md pt-lg">
+<div class="w-full h-px border-t border-dashed border-outline-variant/40"></div>
+<div class="w-full h-px border-t border-dashed border-outline-variant/40"></div>
+<div class="w-full h-px border-t border-dashed border-outline-variant/40"></div>
+<div class="w-full h-px border-t border-dashed border-outline-variant/40"></div>
+</div>
+<!-- Bars -->
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[40%] chart-bar-animate" style="animation-delay: 0.1s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Mon</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[60%] chart-bar-animate" style="animation-delay: 0.2s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Tue</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-primary rounded-t-sm h-[90%] shadow-md chart-bar-animate" style="animation-delay: 0.3s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant font-bold">Wed</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[50%] chart-bar-animate" style="animation-delay: 0.4s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Thu</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[75%] chart-bar-animate" style="animation-delay: 0.5s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Fri</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[30%] chart-bar-animate" style="animation-delay: 0.6s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Sat</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-base w-1/7">
+<div class="w-8 md:w-12 bg-secondary-container rounded-t-sm h-[10%] chart-bar-animate" style="animation-delay: 0.7s;"></div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Sun</span>
+</div>
+</div>
+<div class="mt-md flex justify-center gap-lg">
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 bg-secondary-container rounded-full"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Normal</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 bg-primary rounded-full"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Best Day</span>
+</div>
+</div>
+</section>
+<!-- Insights Cards -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Average Daily Intake -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 p-lg flex flex-col items-start gap-md relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined fill">local_drink</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-xs">Average Daily Intake</h3>
+<div class="flex items-baseline gap-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">2.4</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Liters</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 120px;">local_drink</span>
+</div>
+</div>
+<!-- Best Day -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 p-lg flex flex-col items-start gap-md relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined fill">star</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-xs">Best Day</h3>
+<div class="flex items-baseline gap-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Wednesday</span>
+</div>
+<span class="font-body-md text-body-md text-primary font-medium">3.2 Liters</span>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 120px;">star</span>
+</div>
+</div>
+<!-- Longest Streak -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 p-lg flex flex-col items-start gap-md relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined fill">local_fire_department</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-xs">Longest Streak</h3>
+<div class="flex items-baseline gap-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">14</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Days</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined" style="font-size: 120px;">local_fire_department</span>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-t border-outline-variant/30 dark:border-outline/20 shadow-[0_-2px_8px_rgba(0,0,0,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-xs" data-icon="dashboard">dashboard</span>
+<span class="font-label-lg text-label-lg text-[10px]">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-xs" data-icon="history">history</span>
+<span class="font-label-lg text-label-lg text-[10px]">History</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-full px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-xs fill" data-icon="bar_chart">bar_chart</span>
+<span class="font-label-lg text-label-lg text-[10px] font-bold">Statistics</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-xs" data-icon="settings">settings</span>
+<span class="font-label-lg text-label-lg text-[10px]">Settings</span>
+</a>
+</nav>
+<!-- Desktop Side Nav Overlay (Hidden on Mobile, simplified representation for desktop structure context if needed, but per instructions, nav is handled via top app bar on desktop mostly, or side nav if specified. Bottom bar is suppressed on md. I will suppress BottomBar on md as requested by standard shell rules) -->
+<style>
+        @media (min-width: 768px) {
+            nav.md\:hidden { display: none !important; }
+            body { pb-0; }
+        }
+    </style>
+</body></html>

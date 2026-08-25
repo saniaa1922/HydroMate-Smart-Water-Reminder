@@ -1,0 +1,28 @@
+package com.sania.hydromate.notification
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import com.sania.hydromate.data.repository.PreferencesRepository
+import com.sania.hydromate.worker.ReminderScheduler
+
+class BootReceiver : BroadcastReceiver() {
+
+    override fun onReceive(context: Context, intent: Intent?) {
+        if (intent?.action == Intent.ACTION_BOOT_COMPLETED ||
+            intent?.action == "android.intent.action.QUICKBOOT_POWERON"
+        ) {
+            val prefs = PreferencesRepository(context)
+            if (prefs.notificationsEnabled && prefs.isOnboardingCompleted) {
+                ReminderScheduler.scheduleWorkManagerReminders(
+                    context,
+                    prefs.reminderIntervalMinutes
+                )
+                ReminderScheduler.scheduleExactAlarm(
+                    context,
+                    prefs.reminderIntervalMinutes
+                )
+            }
+        }
+    }
+}

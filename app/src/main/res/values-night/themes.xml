@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base dark application theme. -->
+    <style name="Theme.HydroMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#94CCFF</item>
+        <item name="colorPrimaryContainer">#004B74</item>
+        <item name="colorOnPrimary">#003353</item>
+        <item name="colorOnPrimaryContainer">#CDE5FF</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#B1ECF8</item>
+        <item name="colorSecondaryContainer">#054E58</item>
+        <item name="colorOnSecondary">#00363E</item>
+        <item name="colorOnSecondaryContainer">#CEF5FF</item>
+        <!-- Tertiary brand color. -->
+        <item name="colorTertiary">#4CD6FB</item>
+        <item name="colorTertiaryContainer">#004E5F</item>
+        <item name="colorOnTertiary">#003643</item>
+        <!-- Status bar and navigation bar colors. -->
+        <item name="android:statusBarColor">#191C1E</item>
+        <item name="android:navigationBarColor">#191C1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <!-- Background and Surface -->
+        <item name="android:colorBackground">#111416</item>
+        <item name="colorSurface">#191C1E</item>
+        <item name="colorOnSurface">#E0E3E5</item>
+        <item name="colorOnSurfaceVariant">#BFC7D1</item>
+        <item name="colorOutline">#8A929B</item>
+        <item name="colorOutlineVariant">#404850</item>
+    </style>
+</resources>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HydroMate - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-container": "#aee9f5",
+                      "surface": "#f7f9fb",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-container": "#ecf9ff",
+                      "background": "#f7f9fb",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#404850",
+                      "surface-container-highest": "#e0e3e5",
+                      "outline": "#707881",
+                      "inverse-on-surface": "#eff1f3",
+                      "surface-bright": "#f7f9fb",
+                      "primary": "#005d90",
+                      "on-secondary-fixed": "#001f24",
+                      "secondary-fixed-dim": "#95d0dc",
+                      "on-primary-fixed-variant": "#004b74",
+                      "on-secondary-container": "#2f6b75",
+                      "primary-fixed": "#cde5ff",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#001f27",
+                      "secondary": "#2a6671",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#007c95",
+                      "surface-container-low": "#f2f4f6",
+                      "surface-tint": "#006399",
+                      "inverse-surface": "#2d3133",
+                      "secondary-fixed": "#b1ecf8",
+                      "surface-dim": "#d8dadc",
+                      "on-surface": "#191c1e",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#e6e8ea",
+                      "inverse-primary": "#94ccff",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#bfc7d1",
+                      "on-background": "#191c1e",
+                      "tertiary-fixed": "#b3ebff",
+                      "tertiary": "#006176",
+                      "on-primary-fixed": "#001d32",
+                      "on-secondary-fixed-variant": "#054e58",
+                      "primary-container": "#0077b6",
+                      "tertiary-fixed-dim": "#4cd6fb",
+                      "surface-variant": "#e0e3e5",
+                      "primary-fixed-dim": "#94ccff",
+                      "on-primary-container": "#f3f7ff",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eceef0",
+                      "on-tertiary-fixed-variant": "#004e5f",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "margin-desktop": "64px",
+                      "lg": "24px",
+                      "gutter": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "base": "8px",
+                      "sm": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.5px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "57px",
+                              {
+                                      "lineHeight": "64px",
+                                      "letterSpacing": "-0.25px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.25px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "34px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Custom Toggle Switch Styles based on M3 */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: transparent;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: theme('colors.primary');
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+            background-color: white;
+        }
+        .toggle-label {
+            width: 52px;
+            height: 32px;
+            background-color: theme('colors.surface-variant');
+            border: 2px solid theme('colors.outline');
+            border-radius: 9999px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+        .toggle-label:after {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 20px;
+            height: 20px;
+            background-color: theme('colors.outline');
+            border-radius: 50%;
+            transition: all 0.2s ease-in-out;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            border-color: theme('colors.primary');
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            top: 2px;
+            left: 2px;
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pt-16 pb-[80px] md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl font-title-lg text-title-lg fixed top-0 w-full z-50 border-b border-outline-variant/30 dark:border-outline/20 shadow-sm">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">HydroMate</span>
+</div>
+<div>
+<img alt="User profile avatar" class="w-8 h-8 rounded-full object-cover shadow-sm bg-surface-container-high" data-alt="A small, circular avatar portrait of a healthy individual with a soft, bright smile. The background is a very pale blue. The lighting is soft and studio-quality, emphasizing a clean, clinical yet friendly wellness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIrU5cUVcMP1HPqtbV0hQHIU6KfqZn9IBknLz7M6Ogo5oY2I4gQHEV0-BU9cnpTdNIWlHxAAT3sgV98nAbVtRneQzuNWAQJKn9kwFecchYXUegNQDJsFAwzDWK6dpqLPbywGY3kENRr92yv6-c47_SrOc2W9-GCfNeQ4SF2jHu3_NIAxBX6DIQ3-vi9hy6K3DgafGGx4JhSJ6SgPj1FvRuH_bnpHyba5KxpisAic8WMhITor7LIn8KPw"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-[800px] mx-auto px-margin-mobile md:px-margin-desktop py-lg">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 text-on-surface">Settings</h1>
+<div class="flex flex-col gap-md">
+<!-- Account Section -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant/20">
+<h2 class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Account</h2>
+</div>
+<div class="divide-y divide-outline-variant/20">
+<!-- Edit Profile & Goal -->
+<button class="w-full flex items-center justify-between px-lg py-md hover:bg-surface-container-low transition-colors text-left group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">person</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Edit Profile &amp; Goal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Update your personal details and daily target</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Preferences Section -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-outline-variant/30 overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant/20">
+<h2 class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Preferences</h2>
+</div>
+<div class="divide-y divide-outline-variant/20">
+<!-- Notifications -->
+<div class="flex items-center justify-between px-lg py-md hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Notifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Receive alerts to drink water</p>
+</div>
+</div>
+<div class="relative inline-block w-14 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer opacity-0 z-10" id="toggle-notifications" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle-notifications"></label>
+</div>
+</div>
+<!-- Reminder Interval -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between px-lg py-md hover:bg-surface-container-low transition-colors gap-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">timer</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Reminder Interval</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">How often should we remind you?</p>
+</div>
+</div>
+<div class="relative min-w-[140px] ml-10 sm:ml-0">
+<select class="block w-full appearance-none bg-surface border border-outline text-on-surface py-2 px-4 pr-8 rounded-lg leading-tight focus:outline-none focus:bg-white focus:border-primary focus:ring-1 focus:ring-primary font-body-lg text-body-lg cursor-pointer">
+<option value="30">30 Minutes</option>
+<option selected="" value="60">1 Hour</option>
+<option value="90">1.5 Hours</option>
+<option value="120">2 Hours</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-on-surface-variant">
+<span class="material-symbols-outlined">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<!-- Dark Mode -->
+<div class="flex items-center justify-between px-lg py-md hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">dark_mode</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Dark Mode</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Switch to a darker theme</p>
+</div>
+</div>
+<div class="relative inline-block w-14 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer opacity-0 z-10" id="toggle-darkmode" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle-darkmode"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Danger Zone Section -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-error-container overflow-hidden mt-4">
+<div class="px-lg py-md border-b border-error-container/50 bg-error-container/10">
+<h2 class="font-label-lg text-label-lg text-error tracking-widest uppercase">Danger Zone</h2>
+</div>
+<div>
+<!-- Reset All Data -->
+<button class="w-full flex items-center justify-between px-lg py-md hover:bg-error-container/20 transition-colors text-left group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-error">delete_forever</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-error">Reset All Data</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Permanently delete your history and settings</p>
+</div>
+</div>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant/30 dark:border-outline/20 shadow-[0_-2px_8px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center px-4 py-3 pb-safe">
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">dashboard</span>
+<span class="font-label-lg text-label-lg text-xs">Dashboard</span>
+</a>
+<!-- History -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-label-lg text-label-lg text-xs">History</span>
+</a>
+<!-- Statistics -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1">bar_chart</span>
+<span class="font-label-lg text-label-lg text-xs">Statistics</span>
+</a>
+<!-- Settings (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-full px-5 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-lg text-label-lg text-xs">Settings</span>
+</a>
+</div>
+</nav>
+<!-- Desktop Side Navigation (Hidden on Mobile, Visible on md+) -->
+<!-- Note: The prompt doesn't explicitly call for a SideNav, but a typical responsive M3 layout might have one. 
+         Following instructions to use BottomNav on mobile. I will add a basic Side Nav wrapper for desktop to make the layout complete if needed, 
+         but given the TopApp bar is full width, I will just center the content. -->
+</body></html>

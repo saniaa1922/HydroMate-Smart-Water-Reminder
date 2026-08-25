@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#005D90</color>
+    <color name="primary_container">#0077B6</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#F3F7FF</color>
+    <color name="primary_fixed">#CDE5FF</color>
+    <color name="on_primary_fixed">#001D32</color>
+
+    <color name="secondary">#2A6671</color>
+    <color name="secondary_container">#AEE9F5</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#2F6B75</color>
+    <color name="secondary_fixed">#B1ECF8</color>
+    <color name="on_secondary_fixed">#001F24</color>
+
+    <color name="tertiary">#006176</color>
+    <color name="tertiary_container">#007C95</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#ECF9FF</color>
+
+    <color name="background">#F7F9FB</color>
+    <color name="on_background">#191C1E</color>
+    <color name="surface">#F7F9FB</color>
+    <color name="on_surface">#191C1E</color>
+    <color name="on_surface_variant">#404850</color>
+
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#F2F4F6</color>
+    <color name="surface_container">#ECEEF0</color>
+    <color name="surface_container_high">#E6E8EA</color>
+    <color name="surface_container_highest">#E0E3E5</color>
+
+    <color name="outline">#707881</color>
+    <color name="outline_variant">#BFC7D1</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#93000A</color>
+
+    <!-- Water & Habit specific -->
+    <color name="ic_launcher_background">#005D90</color>
+    <color name="water_blue">#0077B6</color>
+    <color name="water_light_blue">#ADE8F4</color>
+    <color name="streak_fire">#FF6B35</color>
+    <color name="badge_unlocked_bg">#AEE9F5</color>
+    <color name="badge_locked_bg">#E0E3E5</color>
+</resources>

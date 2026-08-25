@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors values-night/themes.xml so views that reference these colors
+         directly (CircularProgressView, MPAndroidChart, badge/bottom-sheet
+         backgrounds) stay consistent with the dark theme, not just views
+         that go through ?attr/colorX. -->
+    <color name="primary">#94CCFF</color>
+    <color name="primary_container">#004B74</color>
+    <color name="on_primary">#003353</color>
+    <color name="on_primary_container">#CDE5FF</color>
+
+    <color name="secondary">#B1ECF8</color>
+    <color name="secondary_container">#054E58</color>
+    <color name="on_secondary">#00363E</color>
+    <color name="on_secondary_container">#CEF5FF</color>
+
+    <color name="tertiary">#4CD6FB</color>
+    <color name="tertiary_container">#004E5F</color>
+    <color name="on_tertiary">#003643</color>
+    <color name="on_tertiary_container">#ECF9FF</color>
+
+    <color name="background">#111416</color>
+    <color name="on_background">#E0E3E5</color>
+    <color name="surface">#191C1E</color>
+    <color name="on_surface">#E0E3E5</color>
+    <color name="on_surface_variant">#BFC7D1</color>
+
+    <color name="surface_container_lowest">#0C0E10</color>
+    <color name="surface_container_low">#191C1E</color>
+    <color name="surface_container">#1D2022</color>
+    <color name="surface_container_high">#282B2D</color>
+    <color name="surface_container_highest">#323538</color>
+
+    <color name="outline">#8A929B</color>
+    <color name="outline_variant">#404850</color>
+
+    <color name="error">#FFB4AB</color>
+    <color name="error_container">#93000A</color>
+    <color name="on_error">#690005</color>
+    <color name="on_error_container">#FFDAD6</color>
+</resources>

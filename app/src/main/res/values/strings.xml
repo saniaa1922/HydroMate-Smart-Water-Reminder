@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">HydroMate</string>
+    <string name="tagline">Smart Water Reminder</string>
+    <string name="welcome_title">Welcome to HydroMate</string>
+    <string name="welcome_subtitle">Let\'s personalize your hydration journey.</string>
+    <string name="your_name">Your Name</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="wakeup_time">Wake-up Time</string>
+    <string name="sleep_time">Sleep Time</string>
+    <string name="suggested_daily_goal">Suggested Daily Goal</string>
+    <string name="optimal_water_intake_desc">Based on your weight, this is your optimal daily water intake.</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Dashboard -->
+    <string name="daily_goal">Daily Goal</string>
+    <string name="stay_hydrated_msg">Stay hydrated, stay healthy.</string>
+    <string name="current_streak">Current Streak: %1$d Days</string>
+    <string name="quick_log">Quick Log</string>
+    <string name="ml_format">%1$d ml</string>
+    <string name="custom">Custom</string>
+    <string name="water_progress">%1$d / %2$d ml</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_achievements">Badges</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Custom Intake Dialog -->
+    <string name="custom_intake">Custom Intake</string>
+    <string name="quick_add">Quick Add</string>
+    <string name="add_intake">Add Intake</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="select_beverage">Select Beverage</string>
+    
+    <!-- History -->
+    <string name="todays_intake">Today\'s Intake</string>
+    <string name="intake_doing_great">You\'re doing great!</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="earlier">Earlier</string>
+    <string name="deleted_intake">Intake record deleted</string>
+    <string name="undo">Undo</string>
+    <string name="no_history">No hydration records yet. Drink up!</string>
+    
+    <!-- Statistics -->
+    <string name="weekly_overview">Weekly Overview</string>
+    <string name="average_daily_intake">Average Daily Intake</string>
+    <string name="best_day">Best Day</string>
+    <string name="longest_streak">Longest Streak</string>
+    <string name="days_count">%1$d Days</string>
+    <string name="liters_format">%1$.1f L</string>
+    
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_subtitle">Track your hydration milestones and collect badges.</string>
+    <string name="unlocked">Unlocked</string>
+    <string name="locked">Locked</string>
+    
+    <!-- Settings -->
+    <string name="account">Account</string>
+    <string name="edit_profile_goal">Edit Profile &amp; Goal</string>
+    <string name="edit_profile_desc">Update your personal details and daily target</string>
+    <string name="preferences">Preferences</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Receive alerts to drink water</string>
+    <string name="reminder_interval">Reminder Interval</string>
+    <string name="reminder_interval_desc">How often should we remind you?</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_mode_desc">Switch to a darker theme</string>
+    <string name="danger_zone">Danger Zone</string>
+    <string name="reset_all_data">Reset All Data</string>
+    <string name="reset_data_desc">Permanently delete your history and settings</string>
+    <string name="reset_confirm_title">Reset Application Data?</string>
+    <string name="reset_confirm_message">This will remove all your water intake logs, streak records, and profile settings. This action cannot be undone.</string>
+    <string name="reset">Reset</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Hydration Reminders</string>
+    <string name="notification_channel_desc">Periodic reminders to drink water and maintain optimal hydration</string>
+    <string name="notification_title">Time for a Glass of Water!</string>
+    <string name="notification_body">Keep up your daily goal! Take a moment to refresh and log your drink.</string>
+    <string name="action_drink_250">Drink 250ml</string>
+    <string name="action_drink_500">Drink 500ml</string>
+</resources>

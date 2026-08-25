@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration file (contains machine-specific paths)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Log/OS files
+*.log
+captures/
+.externalNativeBuild/
+.cxx/

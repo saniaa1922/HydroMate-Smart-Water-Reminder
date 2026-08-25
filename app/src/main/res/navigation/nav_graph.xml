@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.sania.hydromate.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_custom_intake"
+            app:destination="@id/customIntakeBottomSheet" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.sania.hydromate.ui.history.HistoryFragment"
+        android:label="History"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.sania.hydromate.ui.statistics.StatisticsFragment"
+        android:label="Statistics"
+        tools:layout="@layout/fragment_statistics" />
+
+    <fragment
+        android:id="@+id/achievementsFragment"
+        android:name="com.sania.hydromate.ui.achievements.AchievementsFragment"
+        android:label="Achievements"
+        tools:layout="@layout/fragment_achievements" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.sania.hydromate.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settings_to_edit_profile"
+            app:destination="@id/editProfileBottomSheet" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/customIntakeBottomSheet"
+        android:name="com.sania.hydromate.ui.dashboard.CustomIntakeBottomSheetFragment"
+        android:label="Custom Intake"
+        tools:layout="@layout/dialog_custom_intake" />
+
+    <dialog
+        android:id="@+id/editProfileBottomSheet"
+        android:name="com.sania.hydromate.ui.settings.EditProfileBottomSheetFragment"
+        android:label="Edit Profile"
+        tools:layout="@layout/dialog_edit_profile" />
+</navigation>

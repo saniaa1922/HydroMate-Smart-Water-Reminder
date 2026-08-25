@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tvHeaderTitle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:layout_marginBottom="8dp"
+    android:letterSpacing="0.08"
+    android:paddingHorizontal="20dp"
+    android:text="TODAY"
+    android:textAllCaps="true"
+    android:textColor="@color/outline"
+    android:textSize="12sp"
+    android:textStyle="bold" />

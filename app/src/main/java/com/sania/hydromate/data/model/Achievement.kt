@@ -1,0 +1,15 @@
+package com.sania.hydromate.data.model
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "achievements")
+data class Achievement(
+    @PrimaryKey val id: String,
+    val title: String,
+    val description: String,
+    val iconRes: Int,
+    val isUnlocked: Boolean = false,
+    val unlockedAt: Long? = null,
+    val requirementCount: Int = 1
+)
